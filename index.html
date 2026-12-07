@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechProz Inc. | Política de Segurança da Informação</title>
+<meta name="description" content="Política de Segurança da Informação da TechProz Inc. com regras e justificativas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#inicio">TechProz Inc.</a>
+  <nav id="menu" aria-label="Seções"></nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <p class="selo">Política de Segurança da Informação · versão 1.0</p>
+    <h1>Uma tentativa de invasão foi barrada. A próxima não pode depender de sorte.</h1>
+    <p class="lede">Hackers tentaram acessar os servidores da TechProz Inc. As defesas atuais seguraram o ataque. Este documento transforma essa resposta em regras claras para todos os colaboradores, com a justificativa de cada escolha.</p>
+    <dl class="fatos">
+      <div><dt>Ativos protegidos</dt><dd>Dados de clientes e projetos internos</dd></div>
+      <div><dt>Quem deve seguir</dt><dd>Funcionários, terceiros e estagiários</dd></div>
+      <div><dt>Princípios</dt><dd>Confidencialidade, integridade e disponibilidade</dd></div>
+    </dl>
+  </section>
+
+  <section id="escopo" class="bloco estreito">
+    <h2>Objetivo e escopo</h2>
+    <p>Proteger as informações da TechProz contra acesso indevido, alteração e perda. Vale para todos os sistemas, redes, servidores, nuvem, dispositivos corporativos e pessoais usados para trabalho.</p>
+    <p>A política segue a lógica de <strong>defesa em camadas</strong>: se uma barreira falha, a seguinte ainda protege. Também adota o <strong>privilégio mínimo</strong>: cada pessoa acessa só o que precisa para o seu trabalho.</p>
+  </section>
+
+  <section id="politicas" class="bloco">
+    <div class="cab">
+      <h2>As políticas</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por camada"></div>
+    </div>
+    <div id="lista"></div>
+  </section>
+
+  <section id="senha" class="bloco teste">
+    <div>
+      <h2>Teste a regra de senha</h2>
+      <p>Digite uma senha de exemplo (não use uma senha real). O verificador aplica os critérios da política: mínimo de 12 caracteres, mistura de tipos e sem padrões óbvios. Nada é enviado nem armazenado.</p>
+    </div>
+    <div class="campo">
+      <label for="pw">Senha de exemplo</label>
+      <input id="pw" type="text" autocomplete="off" spellcheck="false">
+      <div class="barra" aria-hidden="true"><span id="fill"></span></div>
+      <p id="nivel" aria-live="polite">Digite para avaliar.</p>
+      <ul id="criterios"></ul>
+    </div>
+  </section>
+
+  <section id="incidente" class="bloco estreito">
+    <h2>Se acontecer um incidente</h2>
+    <ol class="passos" id="passos"></ol>
+  </section>
+
+  <section id="justificativa" class="bloco estreito">
+    <h2>Por que esse conjunto de escolhas</h2>
+    <p>O ataque mostrou que o risco é real, mas também que controles técnicos funcionam. Por isso a política combina três tipos de medida: <strong>técnicas</strong> (criptografia, 2FA, backups), <strong>organizacionais</strong> (controle de acesso, resposta a incidentes) e <strong>humanas</strong> (treinamento), porque a maioria das invasões começa com um erro de pessoa, como um clique em phishing.</p>
+    <p>Cada regra tem custo baixo comparado ao prejuízo de um vazamento: multas da LGPD, perda de clientes e paralisação do negócio. As regras são verificáveis (dá para auditar) e revisadas a cada 12 meses ou após qualquer incidente.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p><strong>Equipe de Segurança da Informação</strong></p>
+  <ul>
+    <li>Nome do Integrante 1</li>
+    <li>Nome do Integrante 2</li>
+    <li>Nome do Integrante 3</li>
+    <li>Nome do Integrante 4</li>
+  </ul>
+  <p class="peq">TechProz Inc. é uma empresa fictícia criada para fins acadêmicos.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
