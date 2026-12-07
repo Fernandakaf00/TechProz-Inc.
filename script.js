@@ -21,7 +21,7 @@ function lista(){
 }
 $("#filtros").addEventListener("click",e=>{const b=e.target.closest("button");if(b){filtro=b.dataset.t;lista();}});
 lista();
-const regras=[["12 ou mais caracteres",s=>s.length>=12],["Letra minúscula e maiúscula",s=>/[a-z]/.test(s)&&/[A-Z]/.test(s)],["Pelo menos um número",s=>/\d/.test(s)],["Pelo menos um símbolo",s=>/[^A-Za-z0-9]/.test(s)],["Sem sequências óbvias (123, abc, senha, qwerty)",s=>!/(123|abc|senha|password|qwerty|admin)|(.)\1\1/i.test(s)]];
+const regras=[["12 ou mais caracteres",s=>s.length>=12],["Letra minúscula e maiúscula",s=>/[a-z]/.test(s)&&/[A-Z]/.test(s)],["Pelo menos um número",s=>/\d/.test(s)],["Pelo menos um símbolo",s=>/[^A-Za-z0-9]/.test(s)],["Sem sequências óbvias (123, abc, senha, qwerty)",s=>!/(?:123|abc|senha|password|qwerty|admin)|(.)\1\1/i.test(s)]];
 const niveis=[["Muito fraca","#b3261e"],["Fraca","#c4620a"],["Razoável","#c4620a"],["Boa","#2a7d3f"],["Forte","#2a7d3f"],["Aprovada pela política","#2a7d3f"]];
 function avalia(){
  const s=$("#pw").value;const r=regras.map(([n,f])=>[n,s&&f(s)]);const ok=r.filter(x=>x[1]).length;
